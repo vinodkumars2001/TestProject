@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+     <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+     <AssemblyVersion>1.0.0.6</AssemblyVersion>
+     <FileVersion>1.0.0.6</FileVersion>
+     <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+ <ItemGroup>
+      <!-- Embed the runtime installer + your MSI -->
+    <Content Include="windowsdesktop-runtime-8.0.19-win-x64.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="FrediDirectPrint.msi">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>
